@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #cfd8dc);
+  color: #2b2b2b;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  background: #0d47a1;
+  color: #fff8e1;
+  padding: 25px 10px;
+  font-size: 1.6em;
+  font-weight: 700;
+  border-bottom: 3px solid #fdd835;
+}
+
+.contenedor {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.tarjeta {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 35px;
+  border-top: 4px solid #fdd835;
+}
+
+h2 {
+  color: #0d47a1;
+  margin-top: 25px;
+  border-bottom: 2px solid #e3f2fd;
+  padding-bottom: 6px;
+}
+
+.fila {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.campo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #0d47a1;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1.8px solid #b0bec5;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+}
+
+input:focus, select:focus {
+  border-color: #1565c0;
+  outline: none;
+  background-color: #ffffff;
+}
+
+.radios {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.bloque-seccion {
+  background: #f5f5f5;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #e0e0e0;
+}
+
+.bloque-seccion h3 {
+  color: #1565c0;
+  margin: 5px 0 10px;
+}
+
+.bloque-seccion label {
+  display: block;
+  margin: 5px 0;
+  color: #333;
+}
+
+.mensaje {
+  text-align: center;
+  color: #c62828;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.acciones {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.btn {
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.btn.matricular {
+  background: #1565c0;
+  color: white;
+}
+
+.btn.matricular:hover {
+  background: #0d47a1;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(13, 71, 161, 0.3);
+}
+
+.btn.limpiar {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.btn.limpiar:hover {
+  background: #bdbdbd;
+  transform: scale(1.05);
+}
+
+.tabla-contenedor {
+  margin-top: 40px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  border-top: 4px solid #fdd835;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #1565c0;
+  color: #fff8e1;
+  padding: 10px;
+  text-align: center;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #eeeeee;
+}
+
+tr:nth-child(even) {
+  background: #f1f8fe;
+}
+
+tr:hover {
+  background: #e3f2fd;
+}
